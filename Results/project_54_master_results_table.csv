@@ -1,0 +1,5 @@
+Model / Paradigm,Input Representation,MAE (vx²),RMSE (vx²),MAPE (%),R²,Latency (ms/phantom)
+Classical Marching-Cubes Mesh (3D Surface),Segmented 3D Voxel Volume,42.75,47.31,72.24,0.5047,3555.6
+Random Forest Baseline (200 Trees),13 Tabular Pairwise Features,0.409,0.634,0.72,0.99992,3.11
+3D CNN (4-Block Volumetric Encoder),48³ Binary Contact Patches,2.43,3.17,128.17,0.9979,166.23
+3-Layer GraphSAGE (Bidirectional GNN),"Particle Contact Graph (G=V,E)",0.158,0.217,1.91,0.99999,2.89

@@ -1,0 +1,7 @@
+Evaluation Mode,Model,MAE (vx²),RMSE (vx²),MAPE (%),R²
+Zero-Shot (Sphere-Trained),Random Forest,14.75,21.42,14.79,0.9114
+Zero-Shot (Sphere-Trained),3D CNN,15.29,22.42,532.83,0.903
+Zero-Shot (Sphere-Trained),3-Layer GraphSAGE,14.5,20.6,346.0,0.9181
+Fine-Tuned (15 Epochs),Random Forest,14.03,20.58,72.32,0.9183
+Fine-Tuned (15 Epochs),3D CNN,2.5,3.27,587.74,0.9979
+Fine-Tuned (15 Epochs),3-Layer GraphSAGE,13.38,19.72,264.54,0.9249

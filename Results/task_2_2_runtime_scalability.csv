@@ -1,0 +1,4 @@
+Particles (N),Contacts (E),Marching-Cubes (ms),3D CNN (ms),Random Forest (ms),GraphSAGE (ms),GNN Speedup vs. Mesh
+100,100,1781.36,84.61,29.99,1.186,1501x
+500,500,8906.82,423.03,45.98,2.039,4367x
+2000,2000,35627.28,1692.14,41.47,7.738,4604x
