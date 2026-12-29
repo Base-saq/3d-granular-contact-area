@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, dataset, or benchmark results, please cite the preprint below."
+type: software
+title: "AI-Based Interfacial Contact Area Prediction in 3D Granular Media: Benchmarking Volumetric CNN, GNN, and Classical Surface Meshing"
+authors:
+  - family-names: "Pathan"
+    given-names: "Mohammad Sadique"
+    affiliation: "Department of Physics, Indian Institute of Technology Roorkee"
+  - family-names: "Goswami"
+    given-names: "Mayank"
+    affiliation: "Department of Physics & Mehta Family School of Data Science and Artificial Intelligence, Indian Institute of Technology Roorkee"
+    orcid: "https://orcid.org/0000-0001-8829-9980"
+license: MIT
+repository-code: "https://github.com/Base-saq/3d-granular-contact-area"
+preferred-citation:
+  type: article
+  title: "AI-Based Interfacial Contact Area Prediction in 3D Granular Media: Benchmarking Volumetric CNN, GNN, and Classical Surface Meshing"
+  authors:
+    - family-names: "Pathan"
+      given-names: "Mohammad Sadique"
+      affiliation: "Department of Physics, Indian Institute of Technology Roorkee"
+    - family-names: "Goswami"
+      given-names: "Mayank"
+      affiliation: "Department of Physics & Mehta Family School of Data Science and Artificial Intelligence, Indian Institute of Technology Roorkee"
+      orcid: "https://orcid.org/0000-0001-8829-9980"
+  doi: "10.21203/rs.3.rs-11710298/v1"
+  year: 2026
+  month: 11
+  journal: "Research Square (Preprint)"
+  url: "https://doi.org/10.21203/rs.3.rs-11710298/v1"
